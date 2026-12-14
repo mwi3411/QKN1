@@ -1,4 +1,4 @@
-business_id,business_state,total_long_term_debt,total_equity,debt_to_equity,total_liabilities,total_revenue,debt_to_income
+business_id,business_state,total_long_term_debt,total_equity,debt_to_equity,total_liabilities,total_revenue,debt_to_income_ratio
 422282013,Alabama,5314000,24058479,0.220878469,23698000,137344716,0.03869096791463022
 2775952013,Alabama,1343464000,2858019000,0.470068254,3764193000,1256317000,1.0693670466928331
 2775952026,Alabama,150000,300000,0.5,150000,0,
